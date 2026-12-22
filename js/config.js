@@ -22,15 +22,15 @@ export const STORE = Object.freeze({
   siteUrl: 'https://jeroserfashion.pages.dev',
 
   /** Moneda (código ISO 4217) y formato regional de los precios. */
-  currency: 'USD',
-  locale: 'es-US',
+  currency: 'COP',
+  locale: 'es-CO',
 
   /**
    * WhatsApp para recibir pedidos: solo dígitos, con código de país,
    * sin "+", espacios ni guiones. Ejemplo de formato: '5215512345678'.
    * PENDIENTE: déjalo vacío hasta tener el número real.
    */
-  whatsapp: '3504190252',
+  whatsapp: '573504190252',
 
   /** Correo de contacto (opcional). PENDIENTE. */
   email: 'jeroserfashion@gmail.com',
@@ -39,7 +39,7 @@ export const STORE = Object.freeze({
   socials: Object.freeze({
     instagram: 'https://www.instagram.com/jeroserfashion',
     facebook: 'https://www.facebook.com/profile.php?id=61596393762331',
-    tiktok: 'https://www.instagram.com/@jeroserfashion',
+    tiktok: 'https://www.tiktok.com/@jeroserfashion',
   }),
 });
 
