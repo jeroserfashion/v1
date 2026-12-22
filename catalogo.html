@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo | Jeroser Fashion</title>
+  <meta name="description" content="Explora el catálogo de Jeroser Fashion: filtra por categoría, talla, color y precio, y encuentra tu próxima prenda favorita.">
+  <link rel="canonical" href="https://jeroserfashion.pages.dev/catalogo">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#FAF8F5">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Jeroser Fashion">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Catálogo | Jeroser Fashion">
+  <meta property="og:description" content="Vestidos, blusas, pantalones y chaquetas. Haz tu pedido por WhatsApp.">
+  <meta property="og:url" content="https://jeroserfashion.pages.dev/catalogo">
+  <meta property="og:image" content="https://jeroserfashion.pages.dev/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/layout.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <script type="module" src="/js/main.js"></script>
+  <script type="module" src="/js/pages/catalog.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <header class="site-header" data-site-header></header>
+
+  <main id="main" tabindex="-1">
+    <div class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+          <ol role="list">
+            <li><a href="/">Inicio</a></li>
+            <li aria-current="page">Catálogo</li>
+          </ol>
+        </nav>
+        <h1 id="catalog-title">Catálogo</h1>
+        <p id="catalog-intro">Explora todas nuestras prendas.</p>
+      </div>
+    </div>
+
+    <div class="container catalog">
+      <aside id="filters" class="filters drawer drawer--left" aria-labelledby="filters-title">
+        <div class="drawer__head">
+          <h2 id="filters-title" class="drawer__title">Filtros</h2>
+          <button type="button" class="icon-btn drawer__close" aria-label="Cerrar filtros" data-drawer-close>
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"/><path d="M18 6L6 18"/></svg>
+          </button>
+        </div>
+        <div class="drawer__body">
+          <form id="filters-form" novalidate>
+            <fieldset class="filter-group">
+              <legend>Categoría</legend>
+              <div class="filter-options" id="filter-categories">
+                <div class="skeleton skeleton-line"></div>
+                <div class="skeleton skeleton-line"></div>
+                <div class="skeleton skeleton-line skeleton-line--short"></div>
+              </div>
+            </fieldset>
+
+            <fieldset class="filter-group">
+              <legend>Talla</legend>
+              <div class="chips" id="filter-sizes"></div>
+            </fieldset>
+
+            <fieldset class="filter-group">
+              <legend>Color</legend>
+              <div class="swatches" id="filter-colors"></div>
+            </fieldset>
+
+            <fieldset class="filter-group">
+              <legend>Precio</legend>
+              <div class="price-range">
+                <div class="field">
+                  <label for="min-price">Mínimo</label>
+                  <input class="input" id="min-price" name="min" type="number" inputmode="decimal" min="0" step="1" placeholder="0">
+                </div>
+                <div class="field">
+                  <label for="max-price">Máximo</label>
+                  <input class="input" id="max-price" name="max" type="number" inputmode="decimal" min="0" step="1" placeholder="Sin límite">
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="filter-group">
+              <legend>Mostrar</legend>
+              <label class="checkbox"><input type="checkbox" id="filter-sale" name="oferta"> Solo ofertas</label>
+              <label class="checkbox"><input type="checkbox" id="filter-new" name="nuevo"> Solo novedades</label>
+            </fieldset>
+
+            <button type="button" class="btn-link" id="clear-filters">Limpiar filtros</button>
+          </form>
+        </div>
+        <div class="drawer__foot">
+          <button type="button" class="btn btn--block" id="show-results">Ver resultados</button>
+        </div>
+      </aside>
+
+      <section class="catalog__main" aria-labelledby="catalog-title">
+        <div class="catalog__toolbar">
+          <form class="search-box" id="buscar" role="search">
+            <label class="visually-hidden" for="search-input">Buscar productos</label>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14z"/><path d="M20 20l-4-4"/></svg>
+            <input class="input" type="search" id="search-input" name="q" placeholder="Buscar por nombre o descripción" maxlength="80" autocomplete="off">
+          </form>
+          <p class="catalog__count" id="results-count" aria-live="polite"></p>
+          <div class="catalog__controls">
+            <button type="button" class="btn btn--outline btn--small filters-toggle" id="filters-toggle" aria-controls="filters" aria-expanded="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16"/><path d="M7 12h10"/><path d="M10 18h4"/></svg>
+              Filtrar
+            </button>
+            <label class="visually-hidden" for="sort-select">Ordenar por</label>
+            <select class="select sort-select" id="sort-select">
+              <option value="recientes">Más recientes</option>
+              <option value="precio-asc">Precio: menor a mayor</option>
+              <option value="precio-desc">Precio: mayor a menor</option>
+              <option value="nombre">Nombre (A-Z)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="active-filters" id="active-filters" aria-label="Filtros activos"></div>
+
+        <div class="product-grid" id="product-grid" aria-busy="true"></div>
+
+        <div class="catalog__more">
+          <button type="button" class="btn btn--outline" id="load-more" hidden>Cargar más</button>
+          <p id="load-more-status" aria-live="polite"></p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer" data-site-footer></footer>
+  <noscript><p class="container notice">Activa JavaScript para ver los productos y hacer pedidos.</p></noscript>
+</body>
+</html>

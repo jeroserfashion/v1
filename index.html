@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jeroser Fashion | Tienda de ropa online</title>
+  <meta name="description" content="Jeroser Fashion: ropa elegante y moderna. Descubre vestidos, blusas, pantalones y chaquetas, y haz tu pedido fácil por WhatsApp.">
+  <link rel="canonical" href="https://jeroserfashion.pages.dev/">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#FAF8F5">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Jeroser Fashion">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Jeroser Fashion | Tienda de ropa online">
+  <meta property="og:description" content="Ropa elegante y moderna. Haz tu pedido fácil por WhatsApp.">
+  <meta property="og:url" content="https://jeroserfashion.pages.dev/">
+  <meta property="og:image" content="https://jeroserfashion.pages.dev/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/layout.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="preload" as="image" href="/assets/img/ejemplo/hero.svg" fetchpriority="high">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ClothingStore",
+    "name": "Jeroser Fashion",
+    "url": "https://jeroserfashion.pages.dev/",
+    "logo": "https://jeroserfashion.pages.dev/favicon.svg"
+  }
+  </script>
+  <script type="module" src="/js/main.js"></script>
+  <script type="module" src="/js/pages/home.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <header class="site-header" data-site-header></header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__media">
+        <!-- IMAGEN DE EJEMPLO: reemplázala por una foto real de la colección (WebP, 1200×1500 aprox.) -->
+        <img src="/assets/img/ejemplo/hero.svg" width="1200" height="1500" alt="Imagen de ejemplo de la nueva colección" fetchpriority="high" decoding="async">
+      </div>
+      <div class="hero__content">
+        <span class="eyebrow">Nueva colección</span>
+        <h1 id="hero-title">Elegancia para todos los días</h1>
+        <p>Prendas atemporales, cómodas y fáciles de combinar. Elige tus favoritas y confirma tu pedido por WhatsApp.</p>
+        <div class="hero__actions">
+          <a class="btn" href="/catalogo">Ver colección</a>
+          <a class="btn btn--outline" href="/catalogo?oferta=1">Ver ofertas</a>
+        </div>
+        <p class="sample-note">Contenido de ejemplo: cambia la imagen y los textos.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="perks" aria-label="Cómo comprar">
+        <div class="perk">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <div>
+            <h2>Elige tus prendas</h2>
+            <p>Selecciona talla y color, y agrégalas al carrito.</p>
+          </div>
+        </div>
+        <div class="perk">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5z"/></svg>
+          <div>
+            <h2>Confirma por WhatsApp</h2>
+            <p>Te enviamos el resumen para acordar pago y entrega.</p>
+          </div>
+        </div>
+        <div class="perk">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg>
+          <div>
+            <h2>Recibe tu pedido</h2>
+            <p>Consulta nuestras <a href="/envios">condiciones de envío</a>.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="section" id="categories-section" aria-labelledby="categories-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Explora</span>
+            <h2 id="categories-title">Categorías</h2>
+          </div>
+          <a class="btn-link" href="/catalogo">Ver todo</a>
+        </div>
+        <ul class="category-grid" id="home-categories" role="list" aria-busy="true">
+          <li aria-hidden="true"><div class="skeleton category-tile__media"></div></li>
+          <li aria-hidden="true"><div class="skeleton category-tile__media"></div></li>
+          <li aria-hidden="true"><div class="skeleton category-tile__media"></div></li>
+          <li aria-hidden="true"><div class="skeleton category-tile__media"></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--sand" id="new-section" aria-labelledby="new-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Recién llegado</span>
+            <h2 id="new-title">Novedades</h2>
+          </div>
+          <a class="btn-link" href="/catalogo?nuevo=1">Ver novedades</a>
+        </div>
+        <div class="product-grid" id="home-new" aria-busy="true"></div>
+      </div>
+    </section>
+
+    <section class="section" id="sale-section" aria-labelledby="sale-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Precio especial</span>
+            <h2 id="sale-title">Ofertas</h2>
+          </div>
+          <a class="btn-link" href="/catalogo?oferta=1">Ver ofertas</a>
+        </div>
+        <div class="product-grid" id="home-sale" aria-busy="true"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-site-footer></footer>
+  <noscript><p class="container notice">Activa JavaScript para ver los productos y hacer pedidos.</p></noscript>
+</body>
+</html>

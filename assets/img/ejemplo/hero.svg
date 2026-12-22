@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" width="1200" height="1500" role="img" aria-label="Imagen de ejemplo">
+  <defs><linearGradient id="h" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EFE7DE"/><stop offset="1" stop-color="#DCCDBE"/></linearGradient></defs>
+  <rect width="1200" height="1500" fill="url(#h)"/>
+  <circle cx="820" cy="420" r="300" fill="#E8DFD5"/>
+  <g transform="translate(150 230) scale(1.55)"><path d="M226 170 L300 204 L374 170 L454 202 L494 566 L442 576 L414 336 L420 644 L180 644 L186 336 L158 576 L106 566 L146 202 Z" fill="#CDBBA7"/></g>
+  <g transform="translate(470 300) scale(1.45)"><path d="M252 175 L268 118 L282 118 L290 176 Q300 190 310 176 L318 118 L332 118 L348 175 Q362 250 344 322 L438 688 Q300 724 162 688 L256 322 Q238 250 252 175 Z" fill="#B5654A"/><path d="M256 322 Q300 334 344 322" fill="none" stroke="#8E4A33" stroke-width="3"/></g>
+  <rect x="0" y="1380" width="1200" height="120" fill="#1A1A1A" opacity="0.04"/>
+  <text x="600" y="1450" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="4" fill="#5E5A55">IMAGEN DE EJEMPLO</text>
+</svg>

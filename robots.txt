@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /pedido
+
+Sitemap: https://jeroserfashion.pages.dev/sitemap.xml

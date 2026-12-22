@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Producto | Jeroser Fashion</title>
+  <meta name="description" content="Detalle del producto en Jeroser Fashion: tallas, colores, disponibilidad y guía de tallas.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#FAF8F5">
+  <meta property="og:type" content="product">
+  <meta property="og:site_name" content="Jeroser Fashion">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Producto | Jeroser Fashion">
+  <meta property="og:description" content="Descubre esta prenda en Jeroser Fashion.">
+  <meta property="og:image" content="https://jeroserfashion.pages.dev/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/layout.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <script type="module" src="/js/main.js"></script>
+  <script type="module" src="/js/pages/product.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <header class="site-header" data-site-header></header>
+
+  <main id="main" class="product-page" tabindex="-1">
+    <div class="container" id="product-root" aria-busy="true">
+      <p class="visually-hidden" role="status">Cargando producto…</p>
+      <div class="product-layout" aria-hidden="true">
+        <div class="skeleton gallery__main"></div>
+        <div>
+          <div class="skeleton skeleton-line skeleton-line--short"></div>
+          <div class="skeleton skeleton-line"></div>
+          <div class="skeleton skeleton-line"></div>
+          <div class="skeleton skeleton-line skeleton-line--short"></div>
+        </div>
+      </div>
+    </div>
+
+    <section class="related container" id="related" aria-labelledby="related-title" hidden>
+      <div class="section-head">
+        <h2 id="related-title">También te puede gustar</h2>
+      </div>
+      <div class="product-grid" id="related-grid"></div>
+    </section>
+  </main>
+
+  <dialog class="dialog" id="size-guide" aria-labelledby="size-guide-title">
+    <div class="dialog__head">
+      <h2 id="size-guide-title">Guía de tallas</h2>
+      <button type="button" class="icon-btn" aria-label="Cerrar guía de tallas" data-dialog-close>
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"/><path d="M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="dialog__body">
+      <p class="sample-note">Medidas de referencia de ejemplo: reemplázalas por las medidas reales de tus prendas.</p>
+      <table class="data-table">
+        <caption class="visually-hidden">Medidas corporales en centímetros por talla</caption>
+        <thead>
+          <tr><th scope="col">Talla</th><th scope="col">Busto (cm)</th><th scope="col">Cintura (cm)</th><th scope="col">Cadera (cm)</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">XS</th><td>80–84</td><td>62–66</td><td>88–92</td></tr>
+          <tr><th scope="row">S</th><td>85–89</td><td>67–71</td><td>93–97</td></tr>
+          <tr><th scope="row">M</th><td>90–94</td><td>72–76</td><td>98–102</td></tr>
+          <tr><th scope="row">L</th><td>95–100</td><td>77–82</td><td>103–108</td></tr>
+          <tr><th scope="row">XL</th><td>101–106</td><td>83–88</td><td>109–114</td></tr>
+        </tbody>
+      </table>
+      <h3>Cómo medir</h3>
+      <ul>
+        <li><strong>Busto:</strong> alrededor de la parte más amplia del pecho.</li>
+        <li><strong>Cintura:</strong> en la parte más estrecha del torso.</li>
+        <li><strong>Cadera:</strong> alrededor de la parte más amplia de la cadera.</li>
+      </ul>
+      <p class="muted">Si estás entre dos tallas, escríbenos y te ayudamos a elegir.</p>
+    </div>
+  </dialog>
+
+  <footer class="site-footer" data-site-footer></footer>
+  <noscript><p class="container notice">Activa JavaScript para ver los productos y hacer pedidos.</p></noscript>
+</body>
+</html>

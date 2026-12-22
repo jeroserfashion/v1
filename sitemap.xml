@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Páginas fijas. Para incluir productos y categorías, usa "Generar sitemap" en el panel (sección Productos). -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://jeroserfashion.pages.dev/</loc>
+  </url>
+  <url>
+    <loc>https://jeroserfashion.pages.dev/catalogo</loc>
+  </url>
+  <url>
+    <loc>https://jeroserfashion.pages.dev/nosotros</loc>
+  </url>
+  <url>
+    <loc>https://jeroserfashion.pages.dev/contacto</loc>
+  </url>
+  <url>
+    <loc>https://jeroserfashion.pages.dev/envios</loc>
+  </url>
+  <url>
+    <loc>https://jeroserfashion.pages.dev/privacidad</loc>
+  </url>
+</urlset>
